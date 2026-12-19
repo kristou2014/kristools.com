@@ -1,0 +1,77 @@
+# Kristools
+
+> Kristools (https://kristools.com) is a free collection of 594 online calculators, simulators, converters, generators and printables. No account, calculations run in the browser, available in 6 languages: English, French, Spanish, German, Portuguese, Italian.
+
+## Site
+
+- [Home](https://kristools.com): all universes and themes
+- [About](https://kristools.com/about): who publishes the site, how calculations are built and sourced
+- [Privacy policy](https://kristools.com/privacy)
+- [Cookies](https://kristools.com/cookies)
+- [Contact](https://kristools.com/contact)
+- [Sitemap](https://kristools.com/sitemap.xml)
+
+## Universes
+
+- [Astrology and divination](https://kristools.com/category/astrology): 22 tools; [catalog](catalog/astrology.md)
+- [Play](https://kristools.com/category/play): 49 tools; [catalog](catalog/play.md)
+- [Celebrations and printables](https://kristools.com/category/celebrations): 59 tools; [catalog](catalog/celebrations.md)
+- [Home, garden and farming](https://kristools.com/category/home-nature): 101 tools; [catalog](catalog/home-nature.md)
+- [Money and work](https://kristools.com/category/money-work): 143 tools; [catalog](catalog/money-work.md)
+- [Create and publish](https://kristools.com/category/create): 84 tools; [catalog](catalog/create.md)
+- [Health and learning](https://kristools.com/category/health-learning): 56 tools; [catalog](catalog/health-learning.md)
+- [Travel](https://kristools.com/category/travel): 17 tools; [catalog](catalog/travel.md)
+- [Cars, office and paperwork](https://kristools.com/category/practical-life): 63 tools; [catalog](catalog/practical-life.md)
+
+## Documentation in this repository
+
+- [README](README.md)
+- [Catalog of all tools](catalog/README.md): [tools.json](catalog/tools.json), [tools.csv](catalog/tools.csv)
+- [Travel destinations](destinations.md)
+- [Methodology and sources](methodology.md)
+
+## Popular tools
+
+- [Position Size Calculator: Shares to Buy for Your Risk](https://kristools.com/calculator/position-size-calculator): Enter capital, risk percentage, entry price and stop loss to get the number of units and your maximum loss.
+- [Rental Yield Calculator France: Net, After-Tax, LMNP](https://kristools.com/calculator/rental-yield-calculator): Enter price, rent, charges, vacancy and loan to get gross, net and after-tax yield and cash flow of a French rental: LMNP, micro-BIC or unfurnished.
+- [Rent vs Buy Calculator by State: When Buying Wins](https://kristools.com/calculator/rent-vs-buy-calculator): Compare a buyer's and a renter's net worth year by year, with US state taxes and PMI or UK stamp duty, deposit and mortgage rate.
+- [French Income Tax Calculator (impôt sur le revenu)](https://kristools.com/calculator/french-income-tax-calculator): Enter income, family situation and tax shares to estimate French income tax, with the family quotient and décote.
+- [Currency Converter with Daily Reference Exchange Rates](https://kristools.com/calculator/currency-converter): Enter an amount and two currencies to convert it at the published reference rate, updated every business day.
+- [Mortgage Calculator: Monthly Payment and Amortization](https://kristools.com/calculator/mortgage-calculator): Enter loan amount, term, rate and insurance to get the monthly payment, the total cost and an amortization chart.
+- [French Borrowing Power Calculator: Mortgage Capacity (35%)](https://kristools.com/calculator/french-borrowing-power-calculator): Enter net income, existing loans, rate and term to see how much you can borrow with a 35% debt-to-income cap.
+- [French Notary Fees Calculator: Transfer Tax and Costs](https://kristools.com/calculator/french-notary-fees-calculator): Enter the price of a home or plot in France, old or new build, to estimate transfer taxes, notaire fees, the mortgage guarantee and furniture savings.
+- [French VAT Calculator: Net to Gross and Gross to Net](https://kristools.com/calculator/french-vat-calculator): Enter a net or gross amount and a rate (20%, 10%, 5.5% or 2.1%) to get net, VAT and gross amounts to the cent.
+- [Percentage Calculator: Percent Of, Share and Change](https://kristools.com/calculator/percentage-calculator): Work out X% of an amount, what share a number is of a total, or the percentage change between two values.
+- [SVG Generator: Blobs, Waves, Patterns and Gradients](https://kristools.com/calculator/svg-generator): Pick one of 6 modes (blob, waves, pattern, badge…), adjust colors and seed, then export the result as an SVG file.
+- [Fake Data Generator: Mock JSON, CSV and SQL Test Data](https://kristools.com/calculator/fake-data-generator): Define your columns (name, email, UUID, date…) and generate up to 1,000 fake rows as JSON, CSV or SQL INSERT.
+- [Email Signature Generator: HTML for Gmail and Outlook](https://kristools.com/calculator/email-signature-generator): Pick one of 30 templates, fill in your details and copy the HTML signature into Gmail, Outlook or Apple Mail.
+- [Eisenhower Matrix: Prioritize Tasks by Urgency](https://kristools.com/calculator/eisenhower-matrix): Sort each task by urgency and importance to see what to do now, what to schedule, what to delegate or drop.
+- [Meeting Cost Calculator by Salary and Attendees](https://kristools.com/calculator/meeting-cost-calculator): Enter attendees, average gross salary and duration to get the cost of a meeting, including employer charges.
+- [PDF Watermark Remover (Visual Masking in Browser)](https://kristools.com/calculator/pdf-watermark-remover): Select the area on the preview: an opaque box covers it on every page, processed entirely in your browser.
+- [French Freelance Status Simulator: SASU, EURL, Micro](https://kristools.com/calculator/french-freelance-status-simulator): Enter your revenue to compare take-home pay after French charges and taxes as SASU, EURL, micro or portage.
+- [KDP PDF Formatter: Resize to Amazon Paperback Trim Size](https://kristools.com/calculator/kdp-pdf-formatter): Upload your PDF, pick the trim size and bleed: each page is scaled and centered without distortion for KDP.
+- [T-SQL to Java and C# Converter: SQL Table to Class](https://kristools.com/calculator/sql-table-to-class): Paste a MySQL, PostgreSQL or T-SQL CREATE TABLE and get the model as Java, C#, TypeScript, Go or Rust code.
+- [XML Compare Tool: Differences Between Two XML Files](https://kristools.com/calculator/xml-compare-tool): Paste two XML documents to see, node by node, which tags, attributes and text were added, removed or changed.
+- [French Invoice Generator: Invoices, Quotes, Credit Notes](https://kristools.com/calculator/french-invoice-generator): Add your line items: VAT is totaled per rate, the art. 293 B exemption notice is added if needed, ready to print.
+- [French Gross to Net Salary Calculator (brut en net)](https://kristools.com/calculator/french-gross-to-net-salary): Enter gross pay and status (cadre or non-cadre) to get French net salary before income tax, monthly and yearly.
+- [JWT Decoder: Read Header, Payload and Expiry Date](https://kristools.com/calculator/jwt-decoder): Paste a JWT to view its header and payload as JSON, the iat and exp dates, and whether the token has expired.
+- [Cron Expression Generator with Plain-English Meaning](https://kristools.com/calculator/cron-expression-generator): Build a 5-field cron expression, read what it means in a plain sentence and check its next scheduled run times.
+- [Startup Runway & Burn Rate Calculator: Zero Cash Date](https://kristools.com/calculator/burn-rate-calculator): Enter cash, monthly expenses and MRR to get your net burn, months of runway and the date you run out of cash.
+- [Freelance Rate Calculator: Hourly vs Value-Based Pricing](https://kristools.com/calculator/hourly-vs-value-based-pricing): Enter target income, charges and billable days to get your minimum day rate, then compare it to a value-based fee.
+- [Time Zone Meeting Planner: Best Hours Across Cities](https://kristools.com/calculator/time-zone-meeting-planner): Pick a reference time and cities to see each local time, flagged as office hours, flexible hours or night.
+- [Readability Checker: Flesch Score and Gunning Fog Index](https://kristools.com/calculator/readability-checker): Paste a text to get its Flesch reading ease score from 0 to 100, the Gunning Fog index and average sentence length.
+- [E-Commerce Margin Calculator: Pricing, Break-Even and ROAS](https://kristools.com/calculator/e-commerce-margin-calculator): Work out the net margin of a product sold online: price, VAT, purchase cost, shipping, Stripe fees, ads and returns, break-even and minimum ROAS.
+- [LLM Token Counter and API Cost Estimator](https://kristools.com/calculator/llm-token-counter): Paste a prompt to estimate its token count and API cost for the model you pick (GPT, Gemini, Claude and more).
+
+## Travel
+
+- [Santorini](https://kristools.com/destination/santorini)
+- [Lisbon](https://kristools.com/destination/lisbon)
+- [Barcelona](https://kristools.com/destination/barcelona)
+- [Mallorca](https://kristools.com/destination/mallorca)
+- [Rome](https://kristools.com/destination/rome)
+- [Marrakesh](https://kristools.com/destination/marrakech)
+- [Bali](https://kristools.com/destination/bali)
+- [Bangkok](https://kristools.com/destination/bangkok)
+- [Tokyo](https://kristools.com/destination/tokyo)
+- [Cancún](https://kristools.com/destination/cancun)
